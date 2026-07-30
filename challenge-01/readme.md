@@ -1,4 +1,4 @@
-# Challenge 01 - Personal Portfolio Landing Page
+# Challenge 01 - BLOG PREVIEW CARD
 
 ## Objective
 Your challenge is to build out this blog preview card and get it looking as close to the design as possible.
