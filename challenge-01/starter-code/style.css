@@ -1,1 +1,81 @@
 /* no cheating, you can take help from other resources but don't try to copy-paste */
+
+body {
+	height: 100svh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #f6d050;
+}
+
+article {
+	border-style: solid;
+	border-width: 1px;
+	border-radius: 10px;
+	border-color: #0d0500;
+	box-shadow: #0d0500 5px 5px;
+	background-color: #ffffff;
+	color: #110c00;
+	max-width: 25svw;
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+	gap: 10px;
+}
+
+.category {
+	border-radius: 1px;
+	background-color: #f6d050;
+	font-weight: bold;
+	padding: 5px 7px;
+	align-self: flex-start;
+	margin-top: 15px;
+}
+
+time {
+	color: #9f9f9f;
+}
+
+h1 {
+	margin-top: 3px;
+}
+
+p {
+	color: #9a9a9b;
+	margin-top: -10px;
+}
+
+footer {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.author-photo {
+	max-height: 30px;
+}
+
+address {
+	font-weight: bold;
+	font-style: normal;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+	transform: scale(1);
+	transition: transform 1s ease-out;
+}
+
+a:hover {
+	transform: scale(1.1);
+	transition: transform 1s ease-out;
+}
+
+
+
+@media only screen and (max-width:701px) {
+	article {
+		max-width: 80svw;
+	}
+}
